@@ -1,0 +1,26 @@
+﻿caseID,kind,sigmaWorking_m,formalPositionRMS_m,formalClockRangeSD_m,interpretation
+H3707,historical_artificial,0.39491781664764714,8976117.307602607,8976114.4139093,conditional relative-weight geometry scale; not externally calibrated uncertainty
+H1482,historical_artificial,0.39491781664764714,4174481.531607855,4174480.2500725905,conditional relative-weight geometry scale; not externally calibrated uncertainty
+H740,historical_artificial,0.39491781664764714,7690986.063613486,7690983.755484012,conditional relative-weight geometry scale; not externally calibrated uncertainty
+H1,historical_ordinary_control,0.39491781664764714,4.208971650491286,2.724677222291968,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_42_1,observed_verified_GS_false_rejection,0.39491781664764714,5.273903561020827,3.566423140204294,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_825_2,observed_verified_GS_false_rejection,0.39491781664764714,4.9110546800996335,3.203762972336566,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_2616_1,observed_verified_GS_false_rejection,0.39491781664764714,6.449433877491763,3.9859661475773827,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_2910_2,observed_verified_GS_false_rejection,0.39491781664764714,5.172852442476438,3.4896353712704387,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_3804_1,observed_verified_GS_false_rejection,0.39491781664764714,4.889254564602567,3.4249300612886353,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_5488_1,observed_verified_GS_false_rejection,0.39491781664764714,7.0935953704634365,4.405557284523462,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_5787_1,observed_verified_GS_false_rejection,0.39491781664764714,5.308469719692489,3.5917030716452802,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_6144_1,observed_verified_GS_false_rejection,0.39491781664764714,5.499454136103817,3.8648124319505,conditional relative-weight geometry scale; not externally calibrated uncertainty
+GS_8357_1,observed_verified_GS_false_rejection,0.39491781664764714,7.071767554593886,4.392646743177859,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_011,observed_masked_control,0.39491781664764714,4.862044423698208,3.1048622457190826,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_012,observed_masked_control,0.39491781664764714,4.568556960473826,2.941525878283063,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_018,observed_masked_control,0.39491781664764714,4.520744672549918,2.9121798442092595,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_023,observed_masked_control,0.39491781664764714,5.399140770314581,3.4079203962634357,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_037,observed_masked_control,0.39491781664764714,5.202013962685349,3.14662296635044,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_046,observed_masked_control,0.39491781664764714,4.947956995832143,3.2163692331697398,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_049,observed_masked_control,0.39491781664764714,5.546191379090341,3.7031219781824345,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_050,observed_masked_control,0.39491781664764714,4.5150373639839065,2.944223114712511,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_062,observed_masked_control,0.39491781664764714,4.760863601824965,3.139056852762611,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_065,observed_masked_control,0.39491781664764714,5.835763733723867,3.8286598664032816,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_069,observed_masked_control,0.39491781664764714,5.837327775685953,3.672438618124209,conditional relative-weight geometry scale; not externally calibrated uncertainty
+C_P3_073,observed_masked_control,0.39491781664764714,4.799451751349804,2.9889673519403237,conditional relative-weight geometry scale; not externally calibrated uncertainty

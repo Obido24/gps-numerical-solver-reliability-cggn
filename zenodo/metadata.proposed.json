@@ -1,0 +1,28 @@
+{
+  "title": "Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria",
+  "upload_type": "software",
+  "version": "1.0.0-rc1",
+  "creators": [
+    {
+      "name": "Labija Obed Ojodomo",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    },
+    {
+      "name": "Ahmed Musa",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    },
+    {
+      "name": "Faruna O. Solomon",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    }
+  ],
+  "description": "Private review candidate for GPS numerical solver reliability. Original software/data licence approvals, standalone MATLAB packaging check and complete clean-machine reproduction remain pending. Qualified flag-only QC does not validate observation exclusions; external positioning accuracy is unassessed. Historical NumPy/MATLAB reproduction differences are retained.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Obido24/gps-numerical-solver-reliability-cggn",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Preparation only. Do not publish or register a DOI until all approvals are confirmed and Zenodo is connected."
+}

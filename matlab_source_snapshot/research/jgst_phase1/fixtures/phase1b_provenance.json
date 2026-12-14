@@ -1,0 +1,12 @@
+{
+  "sourceMAT": "results/diagnostics/step2_matched_20171102_113509.mat",
+  "sourceMATSHA256": "5997f7a75bdab4c97adfd6384c4ed722cfd8b2c6a9fb7fb6166e9c08745558db",
+  "fixtureMAT": "phase1b_historical_fixtures.mat",
+  "fixtureMATSHA256": "b99783c0e2e40abc8bf16d2b5ce0a5a0df906ac2d3d0b9c233a7f88157399188",
+  "extractionScript": "scripts/prepare_jgst_phase1b.py",
+  "arrayByteConvention": "IEEE754 binary64, column-major, little-endian; dimensions checked separately",
+  "binaryRoundTrip": "A,b,w and20methodsolutionvectors verified bit-for-bit after MAT5 writing",
+  "originalArrays": true,
+  "reconstructedIntermediatesNotOriginal": true,
+  "phase1CNotExecuted": true
+}

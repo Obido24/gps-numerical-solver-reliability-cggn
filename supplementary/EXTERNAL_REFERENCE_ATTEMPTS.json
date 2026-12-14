@@ -1,0 +1,36 @@
+[
+  {
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/1882/igs16P1882.snx.Z",
+    "attemptDate": "2026-12-11",
+    "success": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/1882/igs16p1882.snx.Z",
+    "attemptDate": "2026-12-11",
+    "success": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://cddis.nasa.gov/archive/gnss/products/1882/igs16P1882.snx.Z",
+    "attemptDate": "2026-12-11",
+    "success": false,
+    "httpStatus": 200,
+    "finalURL": "https://urs.earthdata.nasa.gov/oauth/authorize?client_id=gDQnv1IO0j9O2xXdwS8KMQ&response_type=code&redirect_uri=https%3A%2F%2Fcddis.nasa.gov%2Fproxyauth&state=aHR0cDovL2NkZGlzLm5hc2EuZ292L2FyY2hpdmUvZ25zcy9wcm9kdWN0cy8xODgyL2lnczE2UDE4ODIuc254Llo",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 9416,
+    "error": "not an authenticated/valid expected product; not accepted"
+  },
+  {
+    "url": "https://igs.ign.fr/pub/igs/products/1882/igs16P1882.snx.Z",
+    "attemptDate": "2026-12-11",
+    "success": false,
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "url": "https://files.igs.org/pub/station/log/cggn_20160329.log",
+    "attemptDate": "2026-12-11",
+    "success": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+]

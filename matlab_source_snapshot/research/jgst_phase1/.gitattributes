@@ -1,0 +1,22 @@
+# Preserve exact bytes of new Phase1E payloads used by SHA-256 manifests.
+# Historical paths are deliberately not renormalised.
+/.gitattributes -text
+/PHASE1E_* -text
+/docs/PHASE1E_PREPARATION.md -text
+/entrypoints/run_jgst_phase1e_live_resume.m -text
+/entrypoints/run_jgst_full_comparison.m -text
+/fixtures/phase1e_* -text
+/jgst_run_phase1e_live_resume.m -text
+/jgst_run_stream_comparison.m -text
+/python/*phase1e*.py -text
+/src/jgst_phase1e_config.m -text
+/src/jgst_phase1e_live_emergency.m -text
+/docs/PHASE1E_STORAGE_CORRECTION.md -text
+/src/jgst_stream*.m -text
+/tests/test_jgst_phase1e_guards.m -text
+/tests/test_jgst_stream_store.m -text
+/tests/test_jgst_live_saved_counts.m -text
+/src/jgst_live_saved_counts.m -text
+/entrypoints/run_jgst_phase1e_reporting_tests.m -text
+/jgst_run_phase1e_reporting_tests.m -text
+/python/prepare_phase2_readiness.py -text

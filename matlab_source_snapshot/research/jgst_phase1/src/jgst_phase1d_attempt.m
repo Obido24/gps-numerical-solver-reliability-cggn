@@ -1,0 +1,89 @@
+function attempt=jgst_phase1d_attempt(data,method,cfg,selection,identity)
+% End-to-end native/common policy; first system is the identical frozen test.
+wall=tic;x=data.startPosition_m;b=data.startClockRange_m;
+out=struct('position_m',x,'clockRange_m',b,'clock_s',b/299792458,'converged',false, ...
+ 'failure',data.failure,'history',{{}},'modelFailures',{{}},'finalModel',[],'covariance',[], ...
+ 'nativeConverged',false,'commonAccepted',false,'outerIterations',0,'innerIterations',0, ...
+ 'model_s',0,'reference_s',0,'diagnostic_s',0,'preconditioner_s',0,'algorithmWall_s',0,'verificationRequired',false);
+initialFrozen=[];last=[];
+if data.ok
+ out.failure='outer_iteration_limit';
+ for k=1:cfg.maxOuterIterations
+  t=tic;q=jgst_epoch('evaluate',data,x,b);out.model_s=out.model_s+toc(t);
+  if ~q.ok,out.failure=q.failure;out.modelFailures{end+1}=struct('outerIteration',k,'position_m',x,'clockRange_m',b,'model',q);break,end
+  s=jgst_solve_linear(q.A,q.residual_m,data.weight,method,cfg,data.initialScale);last=s;out.outerIterations=k;out.innerIterations=out.innerIterations+s.iterations;
+  out.algorithmWall_s=out.algorithmWall_s+s.timing.solverWallSeconds;
+  out.diagnostic_s=out.diagnostic_s+s.timing.normalDiagnosticSeconds+s.timing.rectangularDiagnosticSeconds;
+  out.preconditioner_s=out.preconditioner_s+s.timing.preconditionerBuildSeconds;
+  t=tic;if strcmp(method,'QR'),ref=s;else,ref=jgst_solve_linear(q.A,q.residual_m,data.weight,'QR',cfg,data.initialScale);end
+  out.reference_s=out.reference_s+toc(t);
+  dx=norm(s.x_m(1:3)-ref.x_m(1:3));db=abs(s.x_m(4)-ref.x_m(4));
+  suspect=~s.nativeConverged||~s.commonAccepted||~isempty(s.failure)|| ...
+   dx>cfg.materialDiscrepancy_m||db>cfg.materialDiscrepancy_m|| ...
+   s.diagnostics.rectangularEstimatedPositionError_m>cfg.positionTolerance_m|| ...
+   s.diagnostics.rectangularEstimatedClockRangeError_m>cfg.clockRangeTolerance_m|| ...
+   s.diagnostics.normalConditionTimesEps>=1e-4;
+  mustVerify=suspect||selection.controlHP||selection.weakHP||strcmp(selection.category,'anomaly');out.verificationRequired=out.verificationRequired||mustVerify;
+  fullTrace=s.history;
+  scalarTrace=nan(numel(fullTrace),5);
+  for j=1:numel(fullTrace)
+   h=fullTrace{j};if isstruct(h)&&isfield(h,'iteration')&&isfield(h,'diagnostics')
+    scalarTrace(j,:)=[h.iteration h.explicitResidualNorm h.diagnostics.estimatedPositionError_m h.diagnostics.estimatedClockRangeError_m h.diagnostics.rectangularEstimatedPositionError_m];end
+  end
+  if ~mustVerify,s.history={};end
+  if k==1,initialFrozen=s;end
+  h=struct('outerIteration',k,'statePosition_m',x,'stateClockRange_m',b,'actualModel',q, ...
+   'linear',s,'rectangularReferenceSolution_m',ref.x_m,'rectangularReferenceAccepted',ref.commonAccepted, ...
+   'XYZDifferenceFromSameSystemQR_m',dx,'clockDifferenceFromSameSystemQR_m',db, ...
+   'verificationRequired',mustVerify,'fullTraceRetained',mustVerify,'scalarInnerTrace',scalarTrace);
+  out.history{end+1}=h;
+  out.nativeConverged=s.nativeConverged;out.commonAccepted=s.commonAccepted;
+  if ~isempty(s.failure),out.failure=s.failure;break,end
+  if ~s.nativeConverged||~s.commonAccepted,out.failure='diagnostic_disagreement_requires_verification';break,end
+  x=x+s.x_m(1:3);b=b+s.x_m(4);t=tic;post=jgst_epoch('evaluate',data,x,b);out.model_s=out.model_s+toc(t);
+  if ~post.ok,out.failure=post.failure;out.modelFailures{end+1}=struct('outerIteration',k,'position_m',x,'clockRange_m',b,'model',post);break,end
+  if norm(s.x_m(1:3))+s.diagnostics.estimatedPositionError_m<=cfg.positionTolerance_m&& ...
+    abs(s.x_m(4))+s.diagnostics.estimatedClockRangeError_m<=cfg.clockRangeTolerance_m
+   out.converged=true;out.failure='';break
+  end
+ end
+ t=tic;out.finalModel=jgst_epoch('evaluate',data,x,b);out.model_s=out.model_s+toc(t);
+ if out.finalModel.ok,out.covariance=jgst_conditional_covariance(out.finalModel.A,data.weight,x,cfg.assumedSigma_m);end
+end
+out.position_m=x;out.clockRange_m=b;out.clock_s=b/299792458;out.total_s=toc(wall);
+idsafe=strrep(method,'-','_');id=sprintf('e%04d_%s',selection.pilotIndex,idsafe);
+summary=struct('attemptID',id,'epoch',selection.epoch,'category',selection.category,'method',method, ...
+ 'converged',out.converged,'failure',out.failure,'observations',numel(data.id), ...
+ 'outerIterations',out.outerIterations,'innerIterations',out.innerIterations, ...
+ 'nativeConverged',out.nativeConverged,'commonAccepted',out.commonAccepted,'rank',NaN, ...
+ 'conditionScaled',NaN,'conditionNormal',NaN,'PDOP',NaN,'GDOP',NaN,'rawRMS_m',NaN,'weightedRMS_m',NaN, ...
+ 'X_m',x(1),'Y_m',x(2),'Z_m',x(3),'clockRange_m',b,'clock_s',b/299792458, ...
+ 'upClockCorrelation',NaN,'assumedSigma_m',cfg.assumedSigma_m,'varianceFactor',NaN, ...
+ 'algorithmWall_s',out.algorithmWall_s,'model_s',out.model_s,'reference_s',out.reference_s, ...
+ 'diagnostic_s',out.diagnostic_s,'total_s',out.total_s, ...
+ 'initialFrozenXYZDifferenceFromQR_m',NaN,'initialFrozenClockDifferenceFromQR_m',NaN, ...
+ 'terminalXYZDifferenceFromQR_m',NaN,'terminalClockDifferenceFromQR_m',NaN, ...
+ 'eastDifferenceFromQR_m',NaN,'northDifferenceFromQR_m',NaN,'upDifferenceFromQR_m',NaN, ...
+ 'terminalComparisonBothConverged',false,'verificationRequired',out.verificationRequired, ...
+ 'MATFile','','sha256','','checkpoint_s',NaN,'preconditioner_s',out.preconditioner_s);
+if ~isempty(out.history)
+ summary.initialFrozenXYZDifferenceFromQR_m=out.history{1}.XYZDifferenceFromSameSystemQR_m;
+ summary.initialFrozenClockDifferenceFromQR_m=out.history{1}.clockDifferenceFromSameSystemQR_m;
+ summary.rank=last.system.rank;summary.conditionScaled=last.system.conditionScaled;summary.conditionNormal=last.system.conditionNormal;
+end
+if ~isempty(out.finalModel)&&out.finalModel.ok
+ q=out.finalModel;r=q.residual_m;summary.rawRMS_m=sqrt(mean(r.^2));summary.weightedRMS_m=sqrt(sum(data.weight.*r.^2)/sum(data.weight));
+ terminal=jgst_weight_scale(q.A,r,data.weight,data.initialScale);
+ summary.rank=terminal.rank;summary.conditionScaled=terminal.conditionScaled;summary.conditionNormal=terminal.conditionNormal;
+ out.finalWeightedGeometry=terminal;
+ [~,S,V]=svd(q.A,0);sv=diag(S);rk=sum(sv>max(size(q.A))*eps(max(sv)));
+ if rk==4,F=bsxfun(@rdivide,V,sv');Q=F*F';summary.PDOP=sqrt(sum(diag(Q(1:3,1:3))));summary.GDOP=sqrt(trace(Q));end
+ if numel(r)>4&&rk==4,summary.varianceFactor=sum(data.weight.*r.^2)/(numel(r)-4);end
+ if out.covariance.ok,summary.upClockCorrelation=out.covariance.upClockCorrelation;end
+end
+out.total_s=toc(wall);summary.total_s=out.total_s;
+attempt=struct('attemptID',id,'identity',identity,'selection',selection,'initialPosition_m',data.startPosition_m, ...
+ 'initialClockRange_m',data.startClockRange_m,'observationIDs',{data.id},'satellites',{data.satellite}, ...
+ 'relativeWeights',data.weight,'frozenInitialScale',data.initialScale,'rejections',data.rejections, ...
+ 'initialFrozenLinear',initialFrozen,'result',out,'summary',summary,'forwardAccuracyIndependentlyVerified',false);
+end

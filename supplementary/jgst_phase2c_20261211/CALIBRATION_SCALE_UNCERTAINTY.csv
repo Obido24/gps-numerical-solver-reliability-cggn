@@ -1,0 +1,4 @@
+﻿blockMinutes,blocks,replicates,sigmaEstimate_m,bootstrapMedian_m,lower025_m,upper975_m,interpretation
+15,96,1000,0.39491781664764714,0.3947829745999917,0.3835521733368106,0.4078075507437041,working block-bootstrap interval; between-block independence/stationarity not guaranteed
+30,48,1000,0.39491781664764714,0.3947320839734421,0.3796778499416338,0.4088318894544105,working block-bootstrap interval; between-block independence/stationarity not guaranteed
+60,24,1000,0.39491781664764714,0.3949490889460424,0.3742528825461903,0.41307243206870375,working block-bootstrap interval; between-block independence/stationarity not guaranteed

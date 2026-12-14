@@ -1,0 +1,10 @@
+﻿gate,value,lower,upper,passed,interpretation
+validation/calibration robust scale,1.0185498136372313,0.8,1.25,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+absolute median validation z,0.0024382151837910645,0,0.25,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+normalised validation p95 abs(z),1.072817757079884,0,1.2,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+median absolute satellite lag1 correlation,0.02246294119631548,0,0.2,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+elevation 10-20 scale ratio,1.0348359638738458,0.67,1.5,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+elevation 20-30 scale ratio,1.193151918910325,0.67,1.5,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+elevation 30-45 scale ratio,1.0552767697241596,0.67,1.5,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+elevation 45-60 scale ratio,0.9024530588116217,0.67,1.5,True,descriptive model-adequacy gate; not a hypothesis-test significance level
+elevation 60-90 scale ratio,0.8140904316944657,0.67,1.5,True,descriptive model-adequacy gate; not a hypothesis-test significance level

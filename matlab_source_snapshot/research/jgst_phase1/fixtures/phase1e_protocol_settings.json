@@ -1,0 +1,23 @@
+{
+  "status": "preparation_only_no_execution_approval",
+  "primaryPolicy": "A",
+  "positionTolerance_m": 0.0001,
+  "clockRangeTolerance_m": 0.0001,
+  "maxInnerIterations": 500,
+  "maxOuterIterations": 10,
+  "liveEpochs": 6,
+  "liveAttempts": 30,
+  "interruptAfter": 7,
+  "fullEpochs": 8640,
+  "attemptsPerBranch": 43200,
+  "combinedPlannedAttempts": 86400,
+  "minimumFullFreeBytes": 30000000000.0,
+  "QCsplit": {
+    "calibration": "2016-02-01",
+    "validation": "2016-02-02",
+    "frozenEvaluation": "2016-02-03"
+  },
+  "minimumRetainedResidualDF": 2,
+  "PolicyB": "protocol only, not implemented",
+  "screening": "approved frozen artifact consumption only; no masks supplied"
+}

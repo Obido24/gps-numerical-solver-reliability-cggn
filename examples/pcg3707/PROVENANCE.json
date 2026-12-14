@@ -1,0 +1,115 @@
+{
+  "system": 3707,
+  "kind": "deliberately_altered_geometry_historical_fixture",
+  "epochGPS": "2016-02-03 21:48:30",
+  "spreadFactor": 0.001,
+  "originalPhysicalInputs": true,
+  "intermediateStatus": "MATLAB Phase1B reconstruction; not originally saved historical intermediates",
+  "historicalSourcePolicy": "physical estimated XYZ and clock-range <=0.0001m, no independent native stopping test",
+  "historicalIterations": 18,
+  "originalFiles": {
+    "fixture_3707_original.mat": "97e34a48224a887a28ce4313951b3557368a3cedb49ee320cbc45228a6e8a720",
+    "fixture_3707_historical_source_replay_PCG.mat": "5b9b8df372f02566e1d88a6202f8c9aec719d21f133a97808f268e66c03956d0"
+  },
+  "arrays": {
+    "A": {
+      "shape": [
+        9,
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "dcc943b3cf38fce5cf606f01f8c9ba6da868e5d7106dfdf08955e0e21954ca9f"
+    },
+    "b": {
+      "shape": [
+        9
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "480a92599c41bce794532af0c9a233a6c1c22e244abc942e24255c188220c5fb"
+    },
+    "w": {
+      "shape": [
+        9
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "6b7ede5e8e274d13294020e25ce96b75ca17aafad4e5edcd0e2b7032972f0214"
+    },
+    "Aw": {
+      "shape": [
+        9,
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "50ac81c4bf761230f640a83c5c092289fecb78bbec7510ed2cc47616fff65d45"
+    },
+    "lw": {
+      "shape": [
+        9
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "7aee6a9f0a963b66402637b5cd0ea46d5fd33289735d06be47f422cd769eb9d2"
+    },
+    "scale": {
+      "shape": [
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "9d970f06c9579243d9c81c50d3aa52b8edbf000d65c809ed4ed6f3e3acb924dc"
+    },
+    "As": {
+      "shape": [
+        9,
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "6dd21119860f8aab67301e794691565c0bd699f2723f769c215bad375e309db6"
+    },
+    "N": {
+      "shape": [
+        4,
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "06a77be0b37cb7b6519da1d7d40d464921e748dd70e65160ffd2a9ab665437d7"
+    },
+    "rhs": {
+      "shape": [
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "03fb8896abe915613adea103aa5e26dd6772c7fc3c8fef5e7f4f02f8877da812"
+    },
+    "M": {
+      "shape": [
+        4,
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "90add661e7eb4f449cc1d1115ae7e6ff92e008f766e1caac1c4bf7a7d80f3c51"
+    },
+    "historical_solution": {
+      "shape": [
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "c2cd2e38ed775803036103f6c52e12b0137c87a64e5e032b357600512ca3b08a"
+    },
+    "historical_scaled_solution": {
+      "shape": [
+        4
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "6b800966d1e5f86afc48c1c3d7aefe0751a185ebbcdbea1c24c0759a91a81bcb"
+    },
+    "historical_trace": {
+      "shape": [
+        18,
+        6
+      ],
+      "dtype": "float64",
+      "littleEndianCOrderSHA256": "ac47885081540357f3a248968c82834b9d1b90666397854718c7f6ed58fffb28"
+    }
+  },
+  "historicalMATLABValidation": "Previously executed by researcher in Phase1B; new standalone wrapper awaits researcher execution",
+  "externalPositioningTruth": false
+}

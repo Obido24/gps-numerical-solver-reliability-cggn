@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "methods": [
+    "QR",
+    "SVD",
+    "PCG",
+    "LSQR",
+    "Gauss-Seidel"
+  ],
+  "physicalTolerances_m": [
+    0.1,
+    0.01,
+    0.001,
+    0.0001,
+    1e-05,
+    1e-06
+  ],
+  "nativeRelativeTolerance": 1e-10,
+  "iterationCap": 500,
+  "outerIterations": "not executed: frozen-linear study",
+  "LSQR": "SciPy standard LSQR; atol=btol=1e-10, conlim=0, iter_lim=500; native flags not MATLAB R2017a flags",
+  "sourceHashes": {
+    "linear_experiments.py": "9751b6ab248ae38ecae533666b1a91ca87893eac7da94a44891f2f0487c58038",
+    "run_phases34.py": "a417deae5f3915be89027caae4e291600c35cd8aa05ee3ab3f278bf84b405be3",
+    "PHASE3_FROZEN_SELECTION.csv": "84d0c07378909c185f05109091b3e1a573518cb66cdf241a945e0f140278acfe"
+  },
+  "PythonNotHistoricalBitReplay": true
+}

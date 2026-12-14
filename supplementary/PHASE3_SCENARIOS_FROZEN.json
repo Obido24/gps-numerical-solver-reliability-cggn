@@ -1,0 +1,375 @@
+{
+  "scenarios": [
+    {
+      "name": "unrestricted",
+      "family": "base"
+    },
+    {
+      "name": "elevation_15",
+      "family": "elevation",
+      "cutoff": 15
+    },
+    {
+      "name": "elevation_20",
+      "family": "elevation",
+      "cutoff": 20
+    },
+    {
+      "name": "elevation_25",
+      "family": "elevation",
+      "cutoff": 25
+    },
+    {
+      "name": "elevation_30",
+      "family": "elevation",
+      "cutoff": 30
+    },
+    {
+      "name": "elevation_40",
+      "family": "elevation",
+      "cutoff": 40
+    },
+    {
+      "name": "sector_60_0",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 0
+    },
+    {
+      "name": "sector_60_45",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 45
+    },
+    {
+      "name": "sector_60_90",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 90
+    },
+    {
+      "name": "sector_60_135",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 135
+    },
+    {
+      "name": "sector_60_180",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 180
+    },
+    {
+      "name": "sector_60_225",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 225
+    },
+    {
+      "name": "sector_60_270",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 270
+    },
+    {
+      "name": "sector_60_315",
+      "family": "azimuth_sector",
+      "width": 60,
+      "centre": 315
+    },
+    {
+      "name": "sector_90_0",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 0
+    },
+    {
+      "name": "sector_90_45",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 45
+    },
+    {
+      "name": "sector_90_90",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 90
+    },
+    {
+      "name": "sector_90_135",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 135
+    },
+    {
+      "name": "sector_90_180",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 180
+    },
+    {
+      "name": "sector_90_225",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 225
+    },
+    {
+      "name": "sector_90_270",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 270
+    },
+    {
+      "name": "sector_90_315",
+      "family": "azimuth_sector",
+      "width": 90,
+      "centre": 315
+    },
+    {
+      "name": "sector_120_0",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 0
+    },
+    {
+      "name": "sector_120_45",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 45
+    },
+    {
+      "name": "sector_120_90",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 90
+    },
+    {
+      "name": "sector_120_135",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 135
+    },
+    {
+      "name": "sector_120_180",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 180
+    },
+    {
+      "name": "sector_120_225",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 225
+    },
+    {
+      "name": "sector_120_270",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 270
+    },
+    {
+      "name": "sector_120_315",
+      "family": "azimuth_sector",
+      "width": 120,
+      "centre": 315
+    },
+    {
+      "name": "sector_180_0",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 0
+    },
+    {
+      "name": "sector_180_45",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 45
+    },
+    {
+      "name": "sector_180_90",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 90
+    },
+    {
+      "name": "sector_180_135",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 135
+    },
+    {
+      "name": "sector_180_180",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 180
+    },
+    {
+      "name": "sector_180_225",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 225
+    },
+    {
+      "name": "sector_180_270",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 270
+    },
+    {
+      "name": "sector_180_315",
+      "family": "azimuth_sector",
+      "width": 180,
+      "centre": 315
+    },
+    {
+      "name": "canyon_0_0.25",
+      "family": "urban_canyon",
+      "street": 0,
+      "H_over_W": 0.25
+    },
+    {
+      "name": "canyon_0_0.5",
+      "family": "urban_canyon",
+      "street": 0,
+      "H_over_W": 0.5
+    },
+    {
+      "name": "canyon_0_1",
+      "family": "urban_canyon",
+      "street": 0,
+      "H_over_W": 1
+    },
+    {
+      "name": "canyon_0_2",
+      "family": "urban_canyon",
+      "street": 0,
+      "H_over_W": 2
+    },
+    {
+      "name": "canyon_30_0.25",
+      "family": "urban_canyon",
+      "street": 30,
+      "H_over_W": 0.25
+    },
+    {
+      "name": "canyon_30_0.5",
+      "family": "urban_canyon",
+      "street": 30,
+      "H_over_W": 0.5
+    },
+    {
+      "name": "canyon_30_1",
+      "family": "urban_canyon",
+      "street": 30,
+      "H_over_W": 1
+    },
+    {
+      "name": "canyon_30_2",
+      "family": "urban_canyon",
+      "street": 30,
+      "H_over_W": 2
+    },
+    {
+      "name": "canyon_60_0.25",
+      "family": "urban_canyon",
+      "street": 60,
+      "H_over_W": 0.25
+    },
+    {
+      "name": "canyon_60_0.5",
+      "family": "urban_canyon",
+      "street": 60,
+      "H_over_W": 0.5
+    },
+    {
+      "name": "canyon_60_1",
+      "family": "urban_canyon",
+      "street": 60,
+      "H_over_W": 1
+    },
+    {
+      "name": "canyon_60_2",
+      "family": "urban_canyon",
+      "street": 60,
+      "H_over_W": 2
+    },
+    {
+      "name": "canyon_90_0.25",
+      "family": "urban_canyon",
+      "street": 90,
+      "H_over_W": 0.25
+    },
+    {
+      "name": "canyon_90_0.5",
+      "family": "urban_canyon",
+      "street": 90,
+      "H_over_W": 0.5
+    },
+    {
+      "name": "canyon_90_1",
+      "family": "urban_canyon",
+      "street": 90,
+      "H_over_W": 1
+    },
+    {
+      "name": "canyon_90_2",
+      "family": "urban_canyon",
+      "street": 90,
+      "H_over_W": 2
+    },
+    {
+      "name": "canyon_120_0.25",
+      "family": "urban_canyon",
+      "street": 120,
+      "H_over_W": 0.25
+    },
+    {
+      "name": "canyon_120_0.5",
+      "family": "urban_canyon",
+      "street": 120,
+      "H_over_W": 0.5
+    },
+    {
+      "name": "canyon_120_1",
+      "family": "urban_canyon",
+      "street": 120,
+      "H_over_W": 1
+    },
+    {
+      "name": "canyon_120_2",
+      "family": "urban_canyon",
+      "street": 120,
+      "H_over_W": 2
+    },
+    {
+      "name": "canyon_150_0.25",
+      "family": "urban_canyon",
+      "street": 150,
+      "H_over_W": 0.25
+    },
+    {
+      "name": "canyon_150_0.5",
+      "family": "urban_canyon",
+      "street": 150,
+      "H_over_W": 0.5
+    },
+    {
+      "name": "canyon_150_1",
+      "family": "urban_canyon",
+      "street": 150,
+      "H_over_W": 1
+    },
+    {
+      "name": "canyon_150_2",
+      "family": "urban_canyon",
+      "street": 150,
+      "H_over_W": 2
+    }
+  ],
+  "epochCount": 8640,
+  "scenariosPerEpoch": 62,
+  "definition": "Canyon: infinitely long parallel walls, receiver at street centre; horizon elevation atan(2 H/W abs(sin(azimuth-street))). Baseline accepted membership retained; no LOS changes.",
+  "selection": "Before solver runs: each day/family median full-rank condition representative, top5 full-rank condition, one lowest nonzero-rank case and one empty case; global top20; deduplicate actual epoch/mask; selection independent of solver outcomes.",
+  "severeLabel": "conditionScaled >= 1e6 is a descriptive stratum only, not a universal reliability threshold",
+  "kind": "frozen terminal linearised systems; actual saved residual vector subset"
+}

@@ -1,0 +1,18 @@
+{
+  "protocolSHA256": "5b22cfb1ff698ff585337dc4842b33948f2196fbd6bb792ebf4ebceab6cc81dc",
+  "analysisSourceSHA256": "0d468bb1b62c47c574f6d105b17fa32b0c27cbb113c449e338c67121323731b0",
+  "frozenUTC": "2026-12-11T08:19:29.862042+00:00",
+  "calibrationDay": 1,
+  "calibrationEpochs": 2880,
+  "calibrationObservations": 25643,
+  "sigma_m": 0.39491781664764714,
+  "sigmaConservativeWorking_m": 0.41307243206870375,
+  "empiricalLocalThreshold": 4.630706998079735,
+  "empiricalGlobalThreshold": 5.474653818852207,
+  "nominalGlobalPThreshold": 2.8935185185185185e-07,
+  "nominalLocalPThreshold": 2.4112654320987656e-08,
+  "nominalLocalZThreshold": 5.5795608780643855,
+  "automaticExclusionEnabled": false,
+  "stochasticMeaning": "relative-weight residual/model scale, not calibrated instrument noise or externally validated accuracy",
+  "inputLedgerSHA256": "b807a58f525af68883d645be81ff260aa501c56e7cd8b8f065c9af7e69636c5b"
+}

@@ -1,0 +1,103 @@
+{
+  "preparationDate": "2026-12-14",
+  "originalSourcesModified": false,
+  "wholeDayDerivedInputs": [
+    {
+      "path": "historical_layout/results/jgst_phase2b_analysis_20261211/extract_full.py",
+      "sha256": "d7aae996d9ef8df4cbc598d5e3484a6146245816b9f1e23ae9da13f8b5ad5a09",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2b_analysis_20261211/summarise.py",
+      "sha256": "0b35e97bd9b04ee8656ba792de9650e7e593bd5adf68f6df0d7c5777e6277c88",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2b_analysis_20261211/covariance.py",
+      "sha256": "96e8773cb7ab3c25a147ef05a58d4908138f9ef5769def6f9a33a6df90b9e94a",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2b_analysis_20261211/verify_hp.py",
+      "sha256": "5a7db148c34c5f2e0f5edab94e53ad2ec8ea68c4f27b4776d8455e66461a6c4c",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2b_analysis_20261211/figures.py",
+      "sha256": "40ea7ed838e4ae06178ff965f9cebd83578550c3c82833a6299a86f22d5f7d42",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2c_20261211/extract_qc.py",
+      "sha256": "0d913cfbfc8a5672cb9e155c910c0912b596996abd2071cadfa2ec6c39771ee3",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2c_20261211/qc.py",
+      "sha256": "0d468bb1b62c47c574f6d105b17fa32b0c27cbb113c449e338c67121323731b0",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2c_20261211/test_qc_math.py",
+      "sha256": "7892abfda42f4fe2611a2df39feb6e0ff0ca73a2aa590c42617fceebc1d98fd4",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2c_20261211/publication.py",
+      "sha256": "2bb093e15da6d50189f255e83953cda95d58c1a7d734022caab6d1b6c6641583",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2c_20261211/qc_protocol.json",
+      "sha256": "5b22cfb1ff698ff585337dc4842b33948f2196fbd6bb792ebf4ebceab6cc81dc",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2c_20261211/CALIBRATION_FROZEN.json",
+      "sha256": "3321c3261e57c11cd978d4d17b77f418b273f9d96a4283ba06d8227c04dc26cc",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/results/jgst_phase2c_20261211/EVALUATION_RULES_FROZEN.json",
+      "sha256": "a92f9e080df9bb167fd22c9eda5df6bf583a2493acbe452cc9c790c093ffdfdc",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/research/jgst_phase1/python/analyse_phase1d.py",
+      "sha256": "51844556a9e974f7b2dbec351ad57c26b3819f1ed26a1e94fda7dec647a210d8",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "historical_layout/research/jgst_phase1/phase2a_next/validate_96.py",
+      "sha256": "724feda44c9d7dbee17d7f0a98d6867cf53d406926a2da0ebe865f74020d6824",
+      "status": "Unmodified historical scientific source; inspect documented paths/write targets before execution"
+    },
+    {
+      "path": "derived_inputs/observed_linear_day1.npz",
+      "sha256": "d59fbdbcf83dad34c41d0604da117b7b125c38e89181e3e3935a671ba5505082",
+      "sourceSHA256": "3e1b075048f5819dfd36048ee768e45bbb58361cafd5f2140a4b2258ce1e4c87",
+      "epochs": 2880,
+      "rows": 25643,
+      "status": "Lossless NPZ export; all numeric arrays round-trip bit-for-bit; actual directions included; publication rights approval pending"
+    },
+    {
+      "path": "derived_inputs/observed_linear_day2.npz",
+      "sha256": "39b67855082f75dda9ad8a868d17c05f6bc9ed1d9e7876d488513b6441037dce",
+      "sourceSHA256": "a7cdf8fd48daf4756fb81d69151be287c0c67eac22e1aa6f80720e9ccd8b4e27",
+      "epochs": 2880,
+      "rows": 26046,
+      "status": "Lossless NPZ export; all numeric arrays round-trip bit-for-bit; actual directions included; publication rights approval pending"
+    },
+    {
+      "path": "derived_inputs/observed_linear_day3.npz",
+      "sha256": "a3b531b9b815981e4ff1f4f18e9281a3f3efe3119e6873b57073b1f30980af2f",
+      "sourceSHA256": "a8dc34da1396bbf63c0c3bc765a739b19123961f20afdba35469b0dcc863689f",
+      "epochs": 2880,
+      "rows": 24649,
+      "status": "Lossless NPZ export; all numeric arrays round-trip bit-for-bit; actual directions included; publication rights approval pending"
+    }
+  ],
+  "thirdPartyTroposphereExcluded": true,
+  "publiclyPublished": false,
+  "MATLABExecuted": false
+}

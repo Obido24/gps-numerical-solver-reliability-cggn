@@ -1,0 +1,14 @@
+﻿policy,method,classification,count,verifiedDenominator
+commonClassification,QR,correct_acceptance,223,223
+commonClassification,SVD,correct_acceptance,223,223
+commonClassification,PCG,correct_acceptance,223,223
+commonClassification,LSQR,correct_acceptance,223,223
+commonClassification,Gauss-Seidel,correct_acceptance,155,170
+commonClassification,Gauss-Seidel,correct_rejection,15,170
+jointClassification,QR,correct_acceptance,223,223
+jointClassification,SVD,correct_acceptance,223,223
+jointClassification,PCG,correct_acceptance,223,223
+jointClassification,LSQR,correct_acceptance,223,223
+jointClassification,Gauss-Seidel,correct_acceptance,97,170
+jointClassification,Gauss-Seidel,false_rejection,58,170
+jointClassification,Gauss-Seidel,correct_rejection,15,170

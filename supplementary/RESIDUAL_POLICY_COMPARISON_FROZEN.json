@@ -1,0 +1,24 @@
+{
+  "systems": [
+    3707,
+    1482,
+    740
+  ],
+  "policies": [
+    "legacy_normal_only",
+    "legacy_normal_and_rectangular",
+    "gradient_normal_only",
+    "gradient_normal_and_rectangular"
+  ],
+  "variants": [
+    "none",
+    "restart_2",
+    "restart_4",
+    "reorthogonalised"
+  ],
+  "physicalTolerance_m": 0.0001,
+  "cap": 500,
+  "relativeResidualDivergenceGuard": 1000000000000.0,
+  "reason": "Source inspection distinguishes historical PCG rounded residual from current rectangular-gradient-based normal estimate. Both formulations tested; old exploratory records preserved.",
+  "MATLABExecuted": false
+}

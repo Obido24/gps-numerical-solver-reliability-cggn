@@ -1,0 +1,242 @@
+{
+  "scan": {
+    "status": "visibility_scan_and_selection_frozen",
+    "configurations": 535680,
+    "selectedSystems": 75,
+    "families": {
+      "base": {
+        "configurations": 8640,
+        "fullRank": 8640,
+        "insufficient": 0,
+        "rankDeficientWithAtLeastFour": 0,
+        "maximumScaledCondition": 29.74310732185501,
+        "severeAbove1e6": 0
+      },
+      "elevation": {
+        "configurations": 43200,
+        "fullRank": 36374,
+        "insufficient": 6826,
+        "rankDeficientWithAtLeastFour": 0,
+        "maximumScaledCondition": 116242.44490384028,
+        "severeAbove1e6": 0
+      },
+      "azimuth_sector": {
+        "configurations": 276480,
+        "fullRank": 262720,
+        "insufficient": 13760,
+        "rankDeficientWithAtLeastFour": 0,
+        "maximumScaledCondition": 676218.4109562364,
+        "severeAbove1e6": 0
+      },
+      "urban_canyon": {
+        "configurations": 207360,
+        "fullRank": 111367,
+        "insufficient": 95993,
+        "rankDeficientWithAtLeastFour": 0,
+        "maximumScaledCondition": 214162.7996271984,
+        "severeAbove1e6": 0
+      }
+    },
+    "elapsed_s": 103.07222790000003,
+    "solverOutcomesUsedForSelection": false,
+    "inputHashes": {
+      "RAW_DAY1.pkl": "3e1b075048f5819dfd36048ee768e45bbb58361cafd5f2140a4b2258ce1e4c87",
+      "RAW_DAY2.pkl": "a7cdf8fd48daf4756fb81d69151be287c0c67eac22e1aa6f80720e9ccd8b4e27",
+      "RAW_DAY3.pkl": "a8dc34da1396bbf63c0c3bc765a739b19123961f20afdba35469b0dcc863689f"
+    }
+  },
+  "visibilityMethods": [
+    {
+      "method": "QR",
+      "fullRankSystems": 63,
+      "correctAcceptance": 63,
+      "falseAcceptance": 0,
+      "correctRejection": 0,
+      "falseRejection": 0,
+      "maximumIterations": 1,
+      "maximumAcceptedXYZ_m": 3.718122630568058e-06
+    },
+    {
+      "method": "SVD",
+      "fullRankSystems": 63,
+      "correctAcceptance": 63,
+      "falseAcceptance": 0,
+      "correctRejection": 0,
+      "falseRejection": 0,
+      "maximumIterations": 1,
+      "maximumAcceptedXYZ_m": 2.0810879176275573e-05
+    },
+    {
+      "method": "PCG",
+      "fullRankSystems": 63,
+      "correctAcceptance": 43,
+      "falseAcceptance": 0,
+      "correctRejection": 20,
+      "falseRejection": 0,
+      "maximumIterations": 5,
+      "maximumAcceptedXYZ_m": 6.891820024909651e-05
+    },
+    {
+      "method": "LSQR",
+      "fullRankSystems": 63,
+      "correctAcceptance": 62,
+      "falseAcceptance": 0,
+      "correctRejection": 1,
+      "falseRejection": 0,
+      "maximumIterations": 5,
+      "maximumAcceptedXYZ_m": 3.464640979867342e-05
+    },
+    {
+      "method": "Gauss-Seidel",
+      "fullRankSystems": 63,
+      "correctAcceptance": 7,
+      "falseAcceptance": 0,
+      "correctRejection": 36,
+      "falseRejection": 20,
+      "maximumIterations": 500,
+      "maximumAcceptedXYZ_m": 4.6193493315929213e-10
+    }
+  ],
+  "tolerance": [
+    {
+      "tolerance_m": 0.1,
+      "methodSystemOutcomes": 125,
+      "correctAcceptance": 105,
+      "falseAcceptance": 0,
+      "correctRejection": 6,
+      "falseRejection": 14
+    },
+    {
+      "tolerance_m": 0.01,
+      "methodSystemOutcomes": 125,
+      "correctAcceptance": 104,
+      "falseAcceptance": 0,
+      "correctRejection": 6,
+      "falseRejection": 15
+    },
+    {
+      "tolerance_m": 0.001,
+      "methodSystemOutcomes": 125,
+      "correctAcceptance": 100,
+      "falseAcceptance": 0,
+      "correctRejection": 10,
+      "falseRejection": 15
+    },
+    {
+      "tolerance_m": 0.0001,
+      "methodSystemOutcomes": 125,
+      "correctAcceptance": 99,
+      "falseAcceptance": 0,
+      "correctRejection": 12,
+      "falseRejection": 14
+    },
+    {
+      "tolerance_m": 1e-05,
+      "methodSystemOutcomes": 125,
+      "correctAcceptance": 99,
+      "falseAcceptance": 0,
+      "correctRejection": 12,
+      "falseRejection": 14
+    },
+    {
+      "tolerance_m": 1e-06,
+      "methodSystemOutcomes": 125,
+      "correctAcceptance": 98,
+      "falseAcceptance": 0,
+      "correctRejection": 16,
+      "falseRejection": 11
+    }
+  ],
+  "diagnostics": [
+    {
+      "policy": "Common estimate",
+      "outcomes": 1254,
+      "correctAcceptance": 1133,
+      "falseAcceptance": 0,
+      "correctRejection": 119,
+      "falseRejection": 2
+    },
+    {
+      "policy": "Rectangular estimate alone",
+      "outcomes": 1254,
+      "correctAcceptance": 1133,
+      "falseAcceptance": 4,
+      "correctRejection": 115,
+      "falseRejection": 2
+    },
+    {
+      "policy": "Joint native/common",
+      "outcomes": 1254,
+      "correctAcceptance": 1052,
+      "falseAcceptance": 0,
+      "correctRejection": 119,
+      "falseRejection": 83
+    }
+  ],
+  "GSsafeguard": [
+    {
+      "tolerance_m": 0.1,
+      "selectedIncrements": 9,
+      "verifiedCorrectAcceptance": 9,
+      "correctRejection": 0,
+      "falseAcceptance": 0,
+      "medianFirstAcceptedIteration": 129.0,
+      "maximumFirstAcceptedIteration": 178
+    },
+    {
+      "tolerance_m": 0.01,
+      "selectedIncrements": 9,
+      "verifiedCorrectAcceptance": 9,
+      "correctRejection": 0,
+      "falseAcceptance": 0,
+      "medianFirstAcceptedIteration": 197.0,
+      "maximumFirstAcceptedIteration": 253
+    },
+    {
+      "tolerance_m": 0.001,
+      "selectedIncrements": 9,
+      "verifiedCorrectAcceptance": 9,
+      "correctRejection": 0,
+      "falseAcceptance": 0,
+      "medianFirstAcceptedIteration": 260.0,
+      "maximumFirstAcceptedIteration": 327
+    },
+    {
+      "tolerance_m": 0.0001,
+      "selectedIncrements": 9,
+      "verifiedCorrectAcceptance": 9,
+      "correctRejection": 0,
+      "falseAcceptance": 0,
+      "medianFirstAcceptedIteration": 321.0,
+      "maximumFirstAcceptedIteration": 403
+    },
+    {
+      "tolerance_m": 1e-05,
+      "selectedIncrements": 9,
+      "verifiedCorrectAcceptance": 9,
+      "correctRejection": 0,
+      "falseAcceptance": 0,
+      "medianFirstAcceptedIteration": 382.0,
+      "maximumFirstAcceptedIteration": 489
+    },
+    {
+      "tolerance_m": 1e-06,
+      "selectedIncrements": 9,
+      "verifiedCorrectAcceptance": 6,
+      "correctRejection": 3,
+      "falseAcceptance": 0,
+      "medianFirstAcceptedIteration": 423.5,
+      "maximumFirstAcceptedIteration": 466
+    }
+  ],
+  "canonicalToleranceAndVariantRows": 1254,
+  "storedNormalVariantRows": 48,
+  "storedNormalClassifications": {
+    "correct_rejection": 47,
+    "false_acceptance": 1
+  },
+  "highPrecisionUniqueTargets": 76,
+  "corePortNativeRelativeTolerance": 1e-10,
+  "scope": "Frozen saved linear problems; new Python arithmetic and SciPy LSQR; no new nonlinear positioning",
+  "originalMATLABResultsUnchanged": true
+}

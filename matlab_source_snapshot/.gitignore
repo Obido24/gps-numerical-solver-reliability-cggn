@@ -1,0 +1,12 @@
+# Future public release exclusions
+.git/
+.venv/
+node_modules/
+private/
+reviewer_reports/
+credentials*
+.env*
+*.exe
+*.msi
+*.asv
+~$*

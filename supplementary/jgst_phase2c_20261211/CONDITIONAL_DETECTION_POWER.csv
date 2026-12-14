@@ -1,0 +1,17 @@
+﻿residualCofactorLower,residualCofactorUpper,observations,assumedIFBias_m,conditionalMedianLocalPower,conditionalMinLocalPower,conditionalMaxLocalPower,assumption
+0,0.1,1030,3,2.4343285226236033e-07,3.03737380559644e-08,7.455298866488694e-07,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0,0.1,1030,10,8.715956568957539e-05,1.224777839288741e-07,0.0012532451540129895,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0,0.1,1030,30,0.4595165153790942,7.452610721293313e-06,0.9817561873345616,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0,0.1,1030,100,1.0,0.0785870887145231,1.0,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.1,0.25,3895,3,1.6086759043489608e-06,5.293221896878758e-08,6.427413351266449e-06,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.1,0.25,3895,10,0.00616625610043464,1.0996938237453619e-06,0.06389213358320815,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.1,0.25,3895,30,0.9998697292656624,0.0011693531710178378,0.999999999978072,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.1,0.25,3895,100,1.0,0.9979740454633901,1.0,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.25,0.5,22793,3,4.0388820913989796e-06,7.788059854967504e-08,5.5694926228932364e-05,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.25,0.5,22793,10,0.03157968402369635,3.730358455299597e-06,0.5548170169030423,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.25,0.5,22793,30,0.999999988309472,0.011268659546148972,1.0,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.25,0.5,22793,100,1.0,0.9999999693582288,1.0,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.5,1,48620,3,9.493390439727856e-07,8.044614522384145e-08,0.00011841842116764636,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.5,1,48620,10,0.0021127696223287506,4.1123744209125854e-06,0.777966956297022,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.5,1,48620,30,0.995012252641445,0.01325610265449055,1.0,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability
+0.5,1,48620,100,1.0,0.9999999906467316,1.0,independent Gaussian observations and working calibrated scale; unvalidated model illustration; not correct-identification probability

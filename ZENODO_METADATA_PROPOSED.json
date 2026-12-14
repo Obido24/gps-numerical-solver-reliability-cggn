@@ -1,0 +1,33 @@
+{
+  "title": "Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria",
+  "creators": [
+    {
+      "name": "Labija Obed Ojodomo",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    },
+    {
+      "name": "Ahmed Musa",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    },
+    {
+      "name": "Faruna O. Solomon",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    }
+  ],
+  "correspondingAuthor": "Labija Obed Ojodomo",
+  "correspondingEmail": null,
+  "doi": null,
+  "repositoryURL": "https://github.com/Obido24/gps-numerical-solver-reliability-cggn",
+  "ORCIDs": null,
+  "publicationDate": null,
+  "funding": null,
+  "conflicts": null,
+  "proposedLicences": {
+    "originalSoftware": "MIT",
+    "originalResearchDataAndResults": "CC-BY-4.0",
+    "thirdParty": "retain original terms"
+  },
+  "status": "PRIVATE_GITHUB_REVIEW_CANDIDATE",
+  "releaseAuthorised": false,
+  "zenodoConnected": false
+}
