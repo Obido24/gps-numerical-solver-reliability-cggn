@@ -1,5 +1,3 @@
-> Private-upload status: the real repository is https://github.com/Obido24/gps-numerical-solver-reliability-cggn. No public release or DOI exists. Earlier preparation-stage statements below are retained as historical context; current guards and limitations remain in README.md.
-
 # Reproduction scopes and exact outstanding dependencies
 
 1. The standalone physical-input/reference example is locally executed in an isolated filesystem export using existing installed Python/NumPy dependencies. This is not a fresh operating system/dependency environment or third-party replication. Actual NumPy PCG execution differs from historical MATLAB; its rejected 500-iteration outcome is retained. The new MATLAB wrapper is prepared, not executed.
@@ -10,4 +8,4 @@
 6. Actual historical scientific drivers for Phase 2B/2C are included under historical_layout after a targeted privacy/path review, with existing side effects documented by source. Some helpers use h5py and Windows-only msvcrt. Internal manuscript/report writers must not be executed as if they were only plotting functions. Public helper extraction/path adapters must remain distinguishable from original scientific source.
 7. Keep all unsuccessful and indeterminate attempts and signed high-precision targets. New code packaging checks, high-precision WLS verification, numerical solver agreement, nonlinear convergence and external geodetic accuracy are different claims.
 
-The current candidate is a useful bounded release for review, with clear limitations; it is not a fully independently reproduced full-observation pipeline. Persistent publication and clean-machine reproduction concerns remain partially addressed until evidence and approvals exist.
+The current candidate is a useful bounded release for review, with clear limitations; it is not a fully independently reproduced full-observation pipeline. Publication is authorised. Complete independent clean-machine reproduction remains unexecuted; publication does not resolve that limitation.

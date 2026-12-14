@@ -1,0 +1,38 @@
+{
+  "title": "Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Labija Obed Ojodomo",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    },
+    {
+      "name": "Ahmed Musa",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    },
+    {
+      "name": "Faruna O. Solomon",
+      "affiliation": "Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria."
+    }
+  ],
+  "description": "Original implementations and derived numerical evidence for single-station GPS solver reliability at CGGN, Nigeria, for 1–3 February 2016. Includes five numerical methods, conditioning and stopping-diagnostic experiments, independent high-precision verification and the historical PCG false-acceptance fixture. Observation screening remains qualified flag-only; external positioning accuracy is unvalidated. The standalone MATLAB packaging check and complete clean-machine reproduction remain unexecuted. Contrary NumPy reproduction results and unsuccessful numerical outcomes are preserved. The deposited software is MIT licensed; original datasets and derived results are separately CC BY 4.0. Third-party rights are reserved under their original terms. See LICENSING.md and the per-file inventory.",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "GPS",
+    "weighted least squares",
+    "numerical reliability",
+    "stopping diagnostics",
+    "CGGN",
+    "high-precision verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Obido24/gps-numerical-solver-reliability-cggn",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Approved release v1.0.0. No external-accuracy or independently validated observation-exclusion claim. No claim of complete independent clean-machine reproduction. Raw third-party GNSS products and the private manuscript are not included."
+}

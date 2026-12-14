@@ -1,19 +1,21 @@
-UNPUBLISHED CANDIDATE — RIGHTS APPROVAL PENDING
+MIT License
 
-This candidate is prepared for researcher/coauthor/institutional review. It does
-not activate a redistribution licence or assert unconfirmed copyright ownership.
+Copyright (c) 2026 Labija Obed Ojodomo, Ahmed Musa and Faruna O. Solomon
 
-Proposed scope after rights approval:
-  * MIT License: original research software only.
-  * Creative Commons Attribution 4.0 International: original releasable research
-    data and derived results only.
-  * Third-party software/data/products: their original terms and restrictions.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-Before public release confirm the copyright holder(s), institutional obligations,
-coauthor consent and per-file provenance, then install the approved effective
-licence notices. In particular the external TU Wien gpt2_5w.m permission notice
-must not be overwritten or interpreted as an MIT grant. It is not included here.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Author names identify contributors, not an independently verified ownership grant.
-See PROPOSED_SOFTWARE_LICENCE.md, PROPOSED_DATA_LICENCE.md and
-FULL_REPRODUCTION_READINESS.md. No repository publication is authorised yet.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

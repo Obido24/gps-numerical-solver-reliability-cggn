@@ -1,54 +1,39 @@
 # GPS numerical solver reliability — CGGN
 
-**Private review candidate v1.0.0-rc1.** Repository: https://github.com/Obido24/gps-numerical-solver-reliability-cggn. No GitHub release or Zenodo DOI has been published. Keep this repository private until coauthor, institutional/IP-owner, licensing and redistribution approvals are confirmed.
+**Approved public-release preparation, version1.0.0.** Repository: https://github.com/Obido24/gps-numerical-solver-reliability-cggn. The GitHub release and Zenodo DOI will be reported only after they are created and verified. No DOI is currently asserted in this snapshot.
 
-Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria.
+**Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria**
 
-Authors, in confirmed order: Labija Obed Ojodomo; Ahmed Musa; Faruna O. Solomon. All authors: Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria. Corresponding author: Labija Obed Ojodomo; email not yet confirmed. No ORCID or repository/DOI identifier is invented.
+Authors, in approved order: **Labija Obed Ojodomo; Ahmed Musa; Faruna O. Solomon**. All authors: Department of Surveying and Geoinformatics, School of Environmental Technology, Federal University of Technology, Minna, Niger State, Nigeria. Corresponding author: Labija Obed Ojodomo. No email, ORCID, funding declaration or journal-publication detail is invented. Full confirmed names are preserved literally in citation metadata; affiliation is authoritative here and in AUTHORS.md/Zenodo metadata.
 
-## What is reproducible now
+## Research scope and contents
 
-The portable `examples/pcg3707/` fixture contains original physical binary64 A, b and w, exact exported stored MATLAB-replay intermediates, historical computed solution/trace/configuration, provenance and independent reference vectors. Intermediates reconstructed in Phase 1B are labelled reconstructed; they are not relabelled as originally saved historical arrays.
+The study covers **8640 observation epochs** from **1–3February2016 (GPS time)** at CGGN, Toro, Nigeria. Householder QR, SVD, PCG, LSQR and Gauss–Seidel were compared under common PolicyA processing, retaining all failures. The package supplies MATLAB implementations, Python high-precision scripts, original derived numerical systems, tables/figures, settings, input inventories and acquisition/reproduction instructions. The original43,200-attempt results are preserved, not rerun by this release.
 
-Run the contained Python companion from any working directory:
+Observed-data comparisons are separate from deliberately altered numerical stress tests and frozen-linear-system visibility/tolerance experiments. Independent high-precision verification of selected saved systems is numerical WLS verification, not external geodetic truth or complete arbitrary-precision observation-model validation. Purposively selected verification subsets do not estimate population failure probabilities.
 
-```text
-python python/pcg3707_example.py --output /a/new/writable/output
-```
+## Reproduction instructions
 
-This checks input array identities, solves the original physical WLS problem with independent Decimal normal equations and rectangular Householder QR at 80/120 digits, verifies the recorded historical MATLAB solution discrepancy, and executes an actual new NumPy PCG iteration port. **The NumPy port did not reproduce the MATLAB 18-iteration trajectory:** it reached 500 iterations and was rejected in the local export check. This difference is retained, not tuned away. The recorded historical MATLAB vector independently differs from the physical WLS target by approximately 0.114886695057 m XYZ. None of these quantities is external CGGN position accuracy.
+1. Verify files against `SHA256_MANIFEST.csv`; `RELEASE_FILE_INVENTORY.csv` records size/hash/licence scope. Historical manifests under `provenance/` and `matlab_source_snapshot/` preserve their original producer scope and must not be mistaken for current packaging authorisation.
+2. Use Python3.14.3/NumPy2.5.4 for the locally checked environment; other historical helpers use SciPy1.18.1, matplotlib3.11.2, h5py3.16.0 and sometimes Windowsmsvcrt. See `python/requirements.txt` and `ENVIRONMENT_AND_SCOPE.md`.
+3. Run the contained fixture check into a **new external writable output directory**: `python python/pcg3707_example.py --output /new/writable/output`. It verifies original binary64 inputs and recorded MATLAB solution against independent Decimal normal equations and rectangular Householder QR at80/120digits, and runs an actual NumPy PCG port.
+4. The recorded historical PCG3707 MATLAB solution differs from the specified physical WLS target by approximately0.114886695057m XYZ. **The fresh NumPy port did not reproduce the18-iteration MATLAB trajectory:** its locally saved outcome reached500iterations and was rejected, with about7.209953m XYZ discrepancy in this extreme artificial system. Both results, signed vectors and iteration evidence remain unchanged. No algorithm/tolerance was tuned to hide the difference.
+5. `public_processing_adapter.py` verifies the package and exports all8640 frozen physical systems/directions to an explicitly supplied writable layout. See `REPRODUCTION_ADAPTER.md`. Array equality was checked; recreated pickle bytes are not historical producer bytes. Never load untrusted pickle files.
+6. MATLAB target isR2017a9.2.0.538062 PCWIN64. `run_pcg3707_example(researchDate)` is the prepared standalone wrapper; `jgst_public_context` is an explicit input/hash-bound context adapter. **The standalone MATLAB packaging check is unexecuted. Complete clean-machine reproduction is also unexecuted.** No new MATLAB execution is requested or claimed by publication.
+7. Full raw-observation reproduction requires lawful acquisition of original RINEX/SP3/30secondCLK and model dependencies listed in the input inventories. Restricted third-party GPT2w implementation/grid are not bundled. Some historical drivers retain producer paths/version/manifest gates; do not bypass them or overwrite original outputs. Full public-controller adaptation and MATLAB validation remain limitations. See `FULL_REPRODUCTION_READINESS.md`.
 
-The portable MATLAB R2017a wrapper calls the byte-preserved historical solver and original fixture:
+`derived_inputs/observed_linear_day1.npz` through day3 contain all8640 frozen terminal linear systems, IDs, relative weights, projectors and actual satellite directions; they are not a substitute for the nonlinear raw-data pipeline. Additional fixtures and rounded intermediates retain original-versus-reconstructed provenance. Supporting tables include unsuccessful attempts and observation anomalies.
 
-```matlab
-report = run_pcg3707_example('2026-12-14');
-```
+## Scientific limitations
 
-It verifies fixture/source hashes, preserves a new log/MAT/JSON output directory, and compares solution bits, iterations and acceptance. It runs one artificial four-unknown PCG fixture only, not observations or the full experiment. **This new wrapper awaits researcher execution.** The original Phase 1B MATLAB replay previously reproduced the historical result; that is separate from validation of this packaging wrapper. Expected duration is seconds; budget less than 10 MB. A reproduction difference must be reported, never hidden by changing tolerances.
+- **Observation screening has not been independently validated for exclusion.** Accepted Phase2C results are qualified flag-only QC:76338 observations retained, no statistically authorised exclusions or active masks. A screened full comparison is not claimed.
+- **External positioning accuracy is not validated.** Reference coordinates/velocities/covariance have been acquired separately, but frame, antenna and effective code-observation point compatibility remain unresolved. Solver agreement, residual fit and conditional covariance are not external receiver-position or clock accuracy.
+- Native termination, estimated common acceptance, independently verified linear correction accuracy and full nonlinear convergence are different outcomes. Formal Up–clock parameter correlation is not empirical true-error correlation.
+- The standalone MATLAB packaging check and complete independent clean-machine reproduction remain unexecuted. The isolated Python check used installed dependencies and is not third-party end-to-end replication.
+- No solver timing ranking, universal condition-number threshold, operational failure rate or universal method superiority is claimed.
 
-`derived_inputs/observed_linear_day1.npz` through day 3 contain all 8,640 frozen observed systems, projectors, identities, weights and actual directions in lossless numeric/string arrays without pickle loading. These support the visibility census, subject to redistribution approval. The NPZ export is a packaging transformation, not a new observation run.
+## Licensing and archival status
 
-## What remains unverified or dependent
+Author/institution/IP and publication approvals have been confirmed by the researcher. **MIT** applies to original software/documentation; **CC BY4.0** applies separately to original releasable datasets and derived results. Third-party notices/restrictions remain effective. See `LICENSE`, `LICENSES/CC-BY-4.0.txt`, `LICENSING.md` and the file inventory. Raw provider products, restricted GPT2w files, credentials, private reviewer reports/correspondence and the manuscript are excluded.
 
-`matlab_source_snapshot/` preserves numerical/model/controller source, configurations and historical identity manifests. `historical_layout/` adds the actual saved-evidence scientific extraction/QC drivers. Original historical manifests are provenance, **not** a claim that this public subset passes private historical full-controller gates. Some original runners expect `.git/HEAD`, withheld preparation files, older historical inputs and particular relative layouts. Full clean-machine observation processing remains unverified and requires a separately reviewed public packaging/path/version adapter, lawful input acquisition and actual MATLAB execution. Do not bypass manifests or use this candidate to launch a full run.
-
-External `gpt2_5w.m` explicitly contains a TU Wien permission/ESTEC-contract restriction; it is not bundled or relicensed as MIT. Other model routines/grids and raw products retain provider terms. See `FULL_REPRODUCTION_READINESS.md` and the original input inventory. Windows-specific `msvcrt` and `h5py` are dependencies of particular historical extraction helpers; the standalone example needs NumPy and the Python standard library only.
-
-Publication tables, figures, original scientific results and full-precision targets are supplied. Observed Policy A findings, qualified flag-only QC, retained-direction restrictions and artificial numerical stress tests stay separate. All failed/rejected/insufficient cases are retained. No screened full comparison, external coordinate accuracy, third-party independent complete-package replication or public DOI is claimed.
-
-## Rights and publication
-
-MIT is proposed only for original software and CC BY 4.0 only for original releasable data/results. Neither is an effective blanket licence before ownership/coauthor/institutional approval. Third-party terms always remain separate. `LICENSE` records this pending state; no permission is invented. Public release must be explicitly approved after reviewing `SHA256_MANIFEST.csv`, the exact file inventory, licence scopes and reproducibility limitations. Keep local validation outputs and credentials outside the public release.
-
-
-## Scientific and reproduction status at private upload
-
-The standalone MATLAB packaging check and complete clean-machine reproduction are **unexecuted**. No additional MATLAB analysis, statistical experiments or scientific data acquisition was performed for this upload. The existing NumPy PCG reproduction difference, complete signed reference vectors and historical MATLAB evidence remain included unchanged.
-
-Independent observation screening has **not** been validated for exclusion: the accepted Phase2C work is qualified flag-only QC, with no statistically authorised exclusions or active masks. External geodetic positioning accuracy has **not** been validated. Solver agreement and independently verified saved linear increments are not external receiver-position or receiver-clock truth.
-
-The reviewed path/version adapters are now included at repository root; see `REPRODUCTION_ADAPTER.md`. The Python saved-system layout check was previously executed on all8640 systems; the MATLAB context adapter remains prepared/static-inspected only. Historical manifests under `provenance/` and `matlab_source_snapshot/` describe their original scopes. The current `SHA256_MANIFEST.csv` verifies this private upload; it does not activate a full scientific controller or replace original producer authorisation.
-
-No release tag, public GitHub release, Zenodo record or DOI has been created. `ZENODO_RELEASE_CHECKLIST.md` and `zenodo/metadata.proposed.json` prepare a later approved integration. MIT/CCBY4 remain proposed scopes, not confirmed grants. Raw RINEX/SP3/CLK/ANTEX/SINEX products, restricted GPT2w routines/grids, private reviewer reports and credentials are excluded.
-
-Author names are retained in confirmed order without inventing a surname/given-name split. Corresponding email, funding and conflict declarations remain unconfirmed. Confirm structured personal-name fields before final archival metadata approval. This does not change the manuscript author order.
+The release will be tagged **v1.0.0** only after production Zenodo integration is verified. A verified version-specific DOI/badge will then be added on the main branch **without moving the release tag**. `.zenodo.json` fixes author order, affiliation, title, version, licence scope and limitations. No DOI or journal-publication identifier is invented.

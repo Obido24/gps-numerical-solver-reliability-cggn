@@ -1,5 +1,3 @@
-> Private-upload status: the real repository is https://github.com/Obido24/gps-numerical-solver-reliability-cggn. No public release or DOI exists. Earlier preparation-stage statements below are retained as historical context; current guards and limitations remain in README.md.
-
 # Unpublished processing adapter overlay
 
 The reviewed release candidate and its manifest remain unchanged. This overlay is separately versioned, with its own SHA256 manifest. It is not a public release or full scientific controller authorisation.
@@ -26,4 +24,4 @@ This overlay also restores the original root src dependencies expected by the le
 
 Full public nonlinear controller admission/authorisation adaptation and clean-machine MATLAB execution remain unresolved. Historical private manifests are not replaced or bypassed. The30GB admission guard and2GB runtime reserve remain unchanged. Preserve all rejected/failed attempts and qualifications. The contrary NumPy PCG3707 result remains unchanged.
 
-No upload, public repository, Zenodo record or DOI is created. Coauthor/institution/IP rights approval is still required before merging or publishing this overlay.
+The researcher has approved public redistribution of this reviewed overlay under the scoped licences. The production Zenodo connection and DOI are verified separately; neither is assumed from package preparation.

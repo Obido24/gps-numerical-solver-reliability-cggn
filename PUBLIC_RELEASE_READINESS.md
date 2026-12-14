@@ -1,12 +1,7 @@
-> Private-upload status: the real repository is https://github.com/Obido24/gps-numerical-solver-reliability-cggn. No public release or DOI exists. Earlier preparation-stage statements below are retained as historical context; current guards and limitations remain in README.md.
+# Public release status
 
-# Remaining release blockers
+The researcher has confirmed all necessary author/institution/IP, redistribution and publication approvals. The reviewed scientific payloads and contrary reproduction evidence remain unchanged. Licence scope is effective as documented in LICENSING.md.
 
-1. Explicit researcher public GitHub/Zenodo approval has not been given. No public repository URL or DOI exists here.
-2. Confirm actual copyright ownership, institutional requirements and all coauthor licensing consent. MIT and CC BY 4.0 are preferences, not effective blanket grants. Resolve all copied/adapted source and product redistribution terms.
-3. Complete clean-checkout/version/path integration: some authoritative runners expect producer `.git/HEAD` and historical Phase 1B directories. Source hash identities must remain distinguishable from any packaging adapter. No adapter or validation is claimed complete.
-4. Acquire original products using the supplied checksums and official provider terms. Dependencies called by the MATLAB source include gpt2_5w.m, saasthyd.m, vmf1_ht.m and gpt2_5w.grd; these external tropospheric routines/grid are not provided as newly relicensed original code. Preserve their provider/version/provenance. Raw observations, precise orbits/clocks and any historical verification inputs needed by a runner must be placed in the documented paths. No alternate/new products may be silently substituted.
-5. Execute a clean-machine reproduction only after approval and dependencies are present; retain actual logs, hashes, failures and comparison scope. The previous contained Python check does not establish full independent replication. No new MATLAB test is executed now.
-6. Review machine-specific/personal paths and restricted data before publication. The accompanying file inventory marks known personal-path review needs. Internal report-preparation utilities, private reviewer reports, active authorisations and Git development history are excluded. Final manual privacy/rights review remains necessary.
-7. Complete corresponding email, funding and conflicts for article/submission metadata. Author order/affiliation are confirmed. Optional ORCIDs and family/given-name indexing may be supplied by the authors; none are invented.
-8. Replace candidate licence/metadata wording only after actual approval. Create versioned citation metadata and validate it before public release. Use descriptive SPDX licensing and per-file scopes rather than allowing a Zenodo default licence to mislabel mixed content.
+The final repository/history safety scan and public access must be verified before release. The official GitHub v1.0.0 release waits for a verified production Zenodo connection. No DOI is claimed before checking the public archive. Disclosed scientific limitations do not block the authorised release.
+
+Standalone MATLAB packaging and complete clean-machine reproduction remain unexecuted; independent exclusions and external positioning accuracy remain unvalidated. No new MATLAB/scientific experiments are authorised by publication.

@@ -16,18 +16,15 @@
   ],
   "correspondingAuthor": "Labija Obed Ojodomo",
   "correspondingEmail": null,
-  "doi": null,
   "repositoryURL": "https://github.com/Obido24/gps-numerical-solver-reliability-cggn",
-  "ORCIDs": null,
-  "publicationDate": null,
-  "funding": null,
-  "conflicts": null,
-  "proposedLicences": {
+  "version": "1.0.0",
+  "approvedLicences": {
     "originalSoftware": "MIT",
-    "originalResearchDataAndResults": "CC-BY-4.0",
+    "originalDataAndResults": "CC-BY-4.0",
     "thirdParty": "retain original terms"
   },
-  "status": "PRIVATE_GITHUB_REVIEW_CANDIDATE",
-  "releaseAuthorised": false,
-  "zenodoConnected": false
+  "publicReleaseAuthorised": true,
+  "zenodoConnectionVerified": false,
+  "DOI": null,
+  "publicationStatus": "Release creation waits for confirmed Zenodo integration"
 }

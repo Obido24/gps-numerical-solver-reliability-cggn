@@ -1,6 +1,6 @@
 {
   "cff-version": "1.2.0",
-  "message": "Private review candidate, not a published release. Full confirmed author names are literal strings; confirm structured personal-name fields before archival publication. No DOI or release date is asserted.",
+  "message": "Please cite this versioned software and data package. Author names are retained literally in the approved order without inventing given/family-name parsing. MIT applies to original software; CC BY 4.0 applies separately to original datasets/results; see LICENSING.md. The version DOI will be added after the archive is verified.",
   "type": "software",
   "title": "Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria",
   "authors": [
@@ -14,8 +14,17 @@
       "name": "Faruna O. Solomon"
     }
   ],
-  "abstract": "Original research software and derived numerical evidence for single-station GPS solver reliability. Proposed MIT scope for original software and CC BY 4.0 for original research data/results, subject to ownership and third-party rights approval. Public release, DOI and complete clean-machine reproduction remain pending.",
-  "version": "1.0.0-rc1",
+  "version": "1.0.0",
   "url": "https://github.com/Obido24/gps-numerical-solver-reliability-cggn",
-  "repository-code": "https://github.com/Obido24/gps-numerical-solver-reliability-cggn"
+  "repository-code": "https://github.com/Obido24/gps-numerical-solver-reliability-cggn",
+  "license": "MIT",
+  "abstract": "Original implementations and derived numerical evidence for single-station GPS solver reliability at CGGN, Nigeria, for 1–3 February 2016. Includes five numerical methods, conditioning and stopping-diagnostic experiments, independent high-precision verification and the historical PCG false-acceptance fixture. Observation screening remains qualified flag-only; external positioning accuracy is unvalidated. The standalone MATLAB packaging check and complete clean-machine reproduction remain unexecuted. Contrary NumPy reproduction results and unsuccessful numerical outcomes are preserved.",
+  "keywords": [
+    "GPS",
+    "weighted least squares",
+    "numerical reliability",
+    "stopping diagnostics",
+    "CGGN",
+    "high-precision verification"
+  ]
 }
