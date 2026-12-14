@@ -3,7 +3,7 @@ path,bytes,sha256,licenceScope
 .gitignore,162,4ecb67401b88f94e5fe3342da72709f9e2b419e681ebd167976925ebaac682d8,MIT: original software/documentation; retained third-party notices prevail
 .zenodo.json,2364,8151b6002bd2140bfed7a43df0403478e76d924233da6c5da3c8967ac4e7193e,MIT: original software/documentation; retained third-party notices prevail
 AUTHORS.md,460,df5dbd63e4dbb2e7d8106ac40ffe5d772f818d4e8bd351dc2b1385f2cded8957,MIT: original software/documentation; retained third-party notices prevail
-CITATION.cff,1704,90514a864e285eb119cc8f138c56df3ad0dd33c233280fd516b2807b50da2230,MIT: original software/documentation; retained third-party notices prevail
+CITATION.cff,1805,aecaa3fc6cd85bd40837e5bc0bddfe8513ec4f79f76b5d2affc780753ec9e149,MIT: original software/documentation; retained third-party notices prevail
 derived_inputs/C_P3_011.npz,1093,35db9d1fbc43386fce5212d34d9d0389eb7a1f512d248d290ebd87507280eba2,CC-BY-4.0: original releasable research data/results/provenance; provider rights reserved
 derived_inputs/C_P3_012.npz,1088,f1f75c4f06567989626fddb717f34be461caa67fa59bfba13995d1e48f99f15c,CC-BY-4.0: original releasable research data/results/provenance; provider rights reserved
 derived_inputs/C_P3_018.npz,1091,cb698ec65e40ce55f77e4a1f35534b6575da1bf9c0bd1f4b14fc82fb93488e2e,CC-BY-4.0: original releasable research data/results/provenance; provider rights reserved
@@ -302,7 +302,7 @@ python/run_stored_policies.py,2223,22b853b2885ba893eb8518540df25a3477a18fd081298
 python/stored_pcg_variants.py,4295,f6937a530ca982bca015c25a7c6dfdcceb45ec5641efcdba5044d295aaf520a1,MIT: original software/documentation; retained third-party notices prevail
 python/test_linear_experiments.py,1147,9f372da981a2b02458d614ca3cfa9c98447725fb4638d84130bd77c77faa2cfa,MIT: original software/documentation; retained third-party notices prevail
 python/verify_standalone.py,1028,3e97fbb08158b5a9b3f18d9511c0e35678e7f532d79c944872efeccaedbea5c4,MIT: original software/documentation; retained third-party notices prevail
-README.md,6924,35b6e4a8f8bc89d3da322df2118d48b11c47c52ec6d88530f7c6f2b860a41a8a,MIT: original software/documentation; retained third-party notices prevail
+README.md,8232,5af676bf25c4e6c27be246a1a47f4a3399db8c7aa67671115c48fa61bc4a6a6c,MIT: original software/documentation; retained third-party notices prevail
 RELEASE_NOTES_v1.0.0-rc1.md,279,3b5b573585501740639eb91c0d6a18d95cfbb7468e4ed141e3bcfcd9a520cadf,MIT: original software/documentation; retained third-party notices prevail
 RELEASE_NOTES_v1.0.0.md,2203,bd62d4c92d6b69325381aa4397c3e475ef0c8eb06e46067f70ed0cfa9510deb7,MIT: original software/documentation; retained third-party notices prevail
 REPRODUCTION_ADAPTER.md,3154,b0a754817c26a75ed31457b4cd1cf8514e4dac6d608c911d9a53cda5b6d9eed4,MIT: original software/documentation; retained third-party notices prevail

@@ -1,6 +1,8 @@
 # GPS numerical solver reliability — CGGN
 
-**Approved public-release preparation, version1.0.0.** Repository: https://github.com/Obido24/gps-numerical-solver-reliability-cggn. The GitHub release and Zenodo DOI will be reported only after they are created and verified. No DOI is currently asserted in this snapshot.
+**Published reproducibility package, version1.0.0.** Repository: https://github.com/Obido24/gps-numerical-solver-reliability-cggn. [Version-specific DOI](https://doi.org/10.5281/zenodo.25193658) · [Zenodo record](https://zenodo.org/records/25193658) · [GitHub release](https://github.com/Obido24/gps-numerical-solver-reliability-cggn/releases/tag/v1.0.0).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25193658.svg)](https://doi.org/10.5281/zenodo.25193658)
 
 **Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria**
 
@@ -36,4 +38,11 @@ Observed-data comparisons are separate from deliberately altered numerical stres
 
 Author/institution/IP and publication approvals have been confirmed by the researcher. **MIT** applies to original software/documentation; **CC BY4.0** applies separately to original releasable datasets and derived results. Third-party notices/restrictions remain effective. See `LICENSE`, `LICENSES/CC-BY-4.0.txt`, `LICENSING.md` and the file inventory. Raw provider products, restricted GPT2w files, credentials, private reviewer reports/correspondence and the manuscript are excluded.
 
-The release will be tagged **v1.0.0** only after production Zenodo integration is verified. A verified version-specific DOI/badge will then be added on the main branch **without moving the release tag**. `.zenodo.json` fixes author order, affiliation, title, version, licence scope and limitations. No DOI or journal-publication identifier is invented.
+The verified **v1.0.0** archive corresponds to commit `4d8b34b91fae8fd58c98c9b7435adffac1ead7b3`. Version-specific DOI: **10.5281/zenodo.25193658**; concept DOI: **10.5281/zenodo.25193657**. Use the version-specific DOI when citing these results. All383 archived payload files match the release inventory; the deposited ZIP is64,600,869bytes. This DOI/badge update is on main **after archival verification**; the archived release tag is not moved or replaced. `.zenodo.json` fixes author order, affiliation, title, version, licence scope and limitations. No journal-publication identifier is invented.
+
+
+## Citation and data/code availability
+
+Labija Obed Ojodomo, Ahmed Musa and Faruna O. Solomon (2026) *Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria*. Version1.0.0. Research reproducibility package. Zenodo. https://doi.org/10.5281/zenodo.25193658
+
+Code and original releasable derived numerical evidence are archived at https://doi.org/10.5281/zenodo.25193658 . Original software is MIT licensed; original datasets and derived results are CC BY4.0, subject to the documented third-party restrictions. The standalone MATLAB packaging check and complete independent clean-machine reproduction remain unexecuted. Observation exclusions and external positioning accuracy are not independently validated. Raw provider data are obtained using the recorded acquisition instructions.

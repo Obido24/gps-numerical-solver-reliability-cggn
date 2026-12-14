@@ -1,6 +1,6 @@
 {
   "cff-version": "1.2.0",
-  "message": "Please cite this versioned software and data package. Author names are retained literally in the approved order without inventing given/family-name parsing. MIT applies to original software; CC BY 4.0 applies separately to original datasets/results; see LICENSING.md. The version DOI will be added after the archive is verified.",
+  "message": "Please cite this versioned software and data package. Author names are retained literally in the approved order without inventing given/family-name parsing. MIT applies to original software; CC BY 4.0 applies separately to original datasets/results; see LICENSING.md. The version-specific DOI has been independently checked against the public Zenodo archive.",
   "type": "software",
   "title": "Numerical Solver Reliability for Single Station GPS Code Positioning: Conditioning and Stopping Diagnostics at CGGN, Nigeria",
   "authors": [
@@ -26,5 +26,7 @@
     "stopping diagnostics",
     "CGGN",
     "high-precision verification"
-  ]
+  ],
+  "doi": "10.5281/zenodo.25193658",
+  "date-released": "2026-12-14"
 }
